@@ -1,0 +1,9 @@
+flask
+langchain
+langgraph
+langchain-community
+langchain-ollama
+sentence-transformers
+yt-dlp
+numpy
+python-dotenv
