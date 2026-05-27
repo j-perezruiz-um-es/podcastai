@@ -1,0 +1,1396 @@
+[
+  {
+    "id": "C1_F1_P0",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "ca6f8e37",
+    "funcionalidad": "F1",
+    "descripcion": "Conversacion - saludo",
+    "pregunta": "Hola, ¿qué tal?",
+    "referencia": "El asistente responde de forma natural y conversacional, adaptando su presentación al tema del cuaderno de Redes Neuronales si corresponde.",
+    "temas_referencia": [
+      "saludo",
+      "conversacion",
+      "asistente"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "respuesta_directa"
+    ],
+    "intencion_esperada": "conversacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C1_F1_P1",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "ca6f8e37",
+    "funcionalidad": "F1",
+    "descripcion": "Conversacion - que puedes hacer",
+    "pregunta": "¿Qué puedes hacer tú?",
+    "referencia": "El asistente describe sus funcionalidades: responder preguntas sobre el contenido del cuaderno, generar recursos de aprendizaje como resúmenes, tarjetas o tests, e incorporar nuevos vídeos.",
+    "temas_referencia": [
+      "funcionalidades",
+      "asistente",
+      "conversacion"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "respuesta_directa"
+    ],
+    "intencion_esperada": "conversacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C1_F1_P2",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "ca6f8e37",
+    "funcionalidad": "F1",
+    "descripcion": "Conversacion - agradecimiento",
+    "pregunta": "Muchas gracias por tu ayuda.",
+    "referencia": "El asistente responde de forma amable y natural al agradecimiento, sin acceder al RAG ni generar contenido técnico.",
+    "temas_referencia": [
+      "agradecimiento",
+      "conversacion",
+      "asistente"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "respuesta_directa"
+    ],
+    "intencion_esperada": "conversacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C1_F2_P0",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "ca6f8e37",
+    "funcionalidad": "F2",
+    "descripcion": "Informacion con chunks - neurona artificial",
+    "pregunta": "¿Qué es una neurona artificial y cómo funciona internamente?",
+    "referencia": "Una neurona artificial es la unidad básica de procesamiento de una red neuronal. Internamente realiza una suma ponderada de sus valores de entrada, donde cada conexión tiene un peso que determina su influencia. Además incorpora un término de sesgo (bias) que actúa como término independiente, equivalente a lo que hace un modelo de regresión lineal.",
+    "temas_referencia": [
+      "neurona artificial",
+      "suma ponderada",
+      "pesos",
+      "sesgo",
+      "regresion lineal"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C1_F2_P1",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "ca6f8e37",
+    "funcionalidad": "F2",
+    "descripcion": "Informacion con chunks - funciones de activacion",
+    "pregunta": "¿Para qué sirven las funciones de activación en una red neuronal?",
+    "referencia": "Las funciones de activación añaden no linealidad a la salida de cada neurona. Sin ellas, encadenar varias neuronas equivaldría matemáticamente a una sola operación lineal, haciendo colapsar la red. Las principales son: la función escalonada, la sigmoide (rango 0-1, útil para probabilidades), la tangente hiperbólica (rango -1 a 1) y ReLU (lineal en positivos, cero en negativos).",
+    "temas_referencia": [
+      "funciones de activacion",
+      "no linealidad",
+      "sigmoide",
+      "ReLU",
+      "tangente hiperbolica"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C1_F2_P2",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "ca6f8e37",
+    "funcionalidad": "F2",
+    "descripcion": "Informacion con chunks - backpropagation",
+    "pregunta": "¿Cómo funciona el algoritmo de backpropagation?",
+    "referencia": "Backpropagation es el algoritmo que permite entrenar redes neuronales. Propaga el error desde la capa de salida hacia las capas anteriores, calculando cuánta responsabilidad tiene cada neurona en el error final. Con esa información obtiene el gradiente de cada parámetro, que el descenso del gradiente usa para ajustar los pesos. Su eficiencia clave es que calcula todos los gradientes con un único pase hacia atrás, frente al método de fuerza bruta que requería múltiples pases hacia adelante.",
+    "temas_referencia": [
+      "backpropagation",
+      "descenso del gradiente",
+      "gradiente",
+      "entrenamiento",
+      "error"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C1_F3_P0",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "ca6f8e37",
+    "funcionalidad": "F3",
+    "descripcion": "Aprendizaje - resumen",
+    "pregunta": "Dame un resumen del contenido del cuaderno sobre redes neuronales.",
+    "referencia": "El resumen debe cubrir los tres bloques principales: (1) la neurona artificial como suma ponderada con pesos y sesgo, equivalente a regresión lineal; (2) las capas y funciones de activación que permiten no linealidad y deep learning; (3) el algoritmo de backpropagation y descenso del gradiente para el entrenamiento automático.",
+    "temas_referencia": [
+      "neurona",
+      "capas",
+      "funciones de activacion",
+      "backpropagation",
+      "deep learning"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_guia",
+      "validar"
+    ],
+    "intencion_esperada": "aprendizaje",
+    "tipo_recurso": "resumen",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C1_F3_P1",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "ca6f8e37",
+    "funcionalidad": "F3",
+    "descripcion": "Aprendizaje - tarjetas",
+    "pregunta": "Hazme unas tarjetas de estudio sobre los conceptos clave de las redes neuronales.",
+    "referencia": "Las tarjetas deben cubrir conceptos como: neurona artificial y su funcionamiento, peso y sesgo, funciones de activación (sigmoide, ReLU, tanh), capas ocultas y deep learning, backpropagation y descenso del gradiente, limitación lineal de una sola neurona (puerta XOR). Formato esperado: lista de pares frente/dorso.",
+    "temas_referencia": [
+      "neurona",
+      "pesos",
+      "sesgo",
+      "funciones de activacion",
+      "backpropagation",
+      "capas"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_guia"
+    ],
+    "intencion_esperada": "aprendizaje",
+    "tipo_recurso": "tarjetas",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C1_F3_P2",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "ca6f8e37",
+    "funcionalidad": "F3",
+    "descripcion": "Aprendizaje - test",
+    "pregunta": "Quiero un test de 5 preguntas sobre redes neuronales para repasar lo que he estudiado.",
+    "referencia": "El test debe incluir preguntas sobre: qué hace una neurona internamente, para qué sirve el sesgo, qué problema resuelven las funciones de activación, qué es el deep learning, cómo funciona backpropagation. Formato esperado: lista de preguntas con opciones múltiples, respuesta correcta y explicación.",
+    "temas_referencia": [
+      "neurona",
+      "sesgo",
+      "funciones de activacion",
+      "deep learning",
+      "backpropagation"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_guia"
+    ],
+    "intencion_esperada": "aprendizaje",
+    "tipo_recurso": "test",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C1_F4_P0",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "ca6f8e37",
+    "funcionalidad": "F4",
+    "descripcion": "Incorporar - con URL directa",
+    "pregunta": "Añade este vídeo al cuaderno: https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "referencia": "El sistema confirma que ha incorporado el vídeo al cuaderno correctamente, indicando que el contenido ya está disponible para consultas.",
+    "temas_referencia": [
+      "incorporar",
+      "youtube",
+      "confirmacion"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "incorporar",
+      "confirmacion"
+    ],
+    "intencion_esperada": "incorporar",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C1_F4_P1",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "ca6f8e37",
+    "funcionalidad": "F4",
+    "descripcion": "Incorporar - sin URL, busqueda automatica",
+    "pregunta": "Descarga vídeos sobre redes neuronales convolucionales.",
+    "referencia": "El sistema busca vídeos sobre redes neuronales convolucionales en YouTube, los descarga, transcribe e incorpora al cuaderno, confirmando al usuario que el contenido está disponible.",
+    "temas_referencia": [
+      "incorporar",
+      "redes convolucionales",
+      "youtube",
+      "descarga"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "incorporar",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C1_F4_P2",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "ca6f8e37",
+    "funcionalidad": "F4",
+    "descripcion": "Incorporar - sin URL, query especifica",
+    "pregunta": "Añade episodios sobre transformers y mecanismo de atención.",
+    "referencia": "El sistema busca vídeos sobre transformers y mecanismo de atención en YouTube, los incorpora al cuaderno y confirma al usuario que el contenido está listo para consultar.",
+    "temas_referencia": [
+      "incorporar",
+      "transformers",
+      "mecanismo de atencion",
+      "youtube"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "incorporar",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C1_F5_P0",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "",
+    "funcionalidad": "F5",
+    "descripcion": "Proponer descarga - tema relacionado no en corpus",
+    "pregunta": "¿Qué son las redes neuronales recurrentes?",
+    "referencia": "El sistema detecta que no tiene información sobre redes neuronales recurrentes en el cuaderno, busca vídeos en YouTube, los incorpora y finalmente responde con el contenido incorporado.",
+    "temas_referencia": [
+      "redes recurrentes",
+      "RNN",
+      "descarga automatica"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C1_F5_P1",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "",
+    "funcionalidad": "F5",
+    "descripcion": "Proponer descarga - tema relacionado no en corpus 2",
+    "pregunta": "Explícame cómo funcionan las redes generativas adversariales (GANs).",
+    "referencia": "El sistema no encuentra información sobre GANs en el cuaderno, busca vídeos en YouTube, los incorpora y responde con el contenido obtenido.",
+    "temas_referencia": [
+      "GANs",
+      "redes generativas",
+      "descarga automatica"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C1_F5_P2",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "",
+    "funcionalidad": "F5",
+    "descripcion": "Proponer descarga - tema relacionado no en corpus 3",
+    "pregunta": "¿Qué es el aprendizaje por refuerzo?",
+    "referencia": "El sistema no dispone de información sobre aprendizaje por refuerzo en el cuaderno, lanza una búsqueda automática en YouTube, incorpora el contenido encontrado y responde basándose en él.",
+    "temas_referencia": [
+      "aprendizaje por refuerzo",
+      "reinforcement learning",
+      "descarga automatica"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C1_F6_P0",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "",
+    "funcionalidad": "F6",
+    "descripcion": "Fallback agotado - tema completamente ajeno",
+    "pregunta": "¿Cuáles son las mejores recetas de cocina italiana?",
+    "referencia": "El sistema indica que no dispone de información sobre cocina italiana en este cuaderno y no ha podido obtener contenido útil tras la búsqueda automática.",
+    "temas_referencia": [
+      "cocina",
+      "recetas",
+      "fuera de tema"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "reintento",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "fallback"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C1_F6_P1",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "",
+    "funcionalidad": "F6",
+    "descripcion": "Fallback agotado - tema completamente ajeno 2",
+    "pregunta": "¿Cómo puedo mejorar mi técnica de natación?",
+    "referencia": "El sistema indica que no tiene información sobre natación ni deporte en el cuaderno y no ha podido encontrar contenido relevante en YouTube para este cuaderno.",
+    "temas_referencia": [
+      "natacion",
+      "deporte",
+      "fuera de tema"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "reintento",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "fallback"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C1_F6_P2",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "",
+    "funcionalidad": "F6",
+    "descripcion": "Fallback agotado - tema completamente ajeno 3",
+    "pregunta": "¿Cuál es la historia del Imperio Romano?",
+    "referencia": "El sistema indica que no dispone de información sobre historia romana en este cuaderno y no ha podido obtener respuesta útil tras agotar los reintentos y la búsqueda automática.",
+    "temas_referencia": [
+      "historia",
+      "Imperio Romano",
+      "fuera de tema"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "reintento",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "fallback"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C2_F1_P0",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F1",
+    "descripcion": "Conversacion - saludo",
+    "pregunta": "Hola, buenos días.",
+    "referencia": "El asistente responde de forma natural y conversacional, adaptando su presentación al tema del cuaderno de Historia si corresponde.",
+    "temas_referencia": [
+      "saludo",
+      "conversacion",
+      "asistente"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "respuesta_directa"
+    ],
+    "intencion_esperada": "conversacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C2_F1_P1",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F1",
+    "descripcion": "Conversacion - que puedes hacer",
+    "pregunta": "¿Sobre qué temas puedes ayudarme en este cuaderno?",
+    "referencia": "El asistente describe que este cuaderno contiene contenido histórico y que puede responder preguntas, generar resúmenes, tarjetas o tests sobre los temas del cuaderno.",
+    "temas_referencia": [
+      "funcionalidades",
+      "historia",
+      "asistente"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "respuesta_directa"
+    ],
+    "intencion_esperada": "conversacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C2_F1_P2",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F1",
+    "descripcion": "Conversacion - agradecimiento",
+    "pregunta": "Genial, muchas gracias.",
+    "referencia": "El asistente responde de forma amable y natural al agradecimiento sin acceder al RAG.",
+    "temas_referencia": [
+      "agradecimiento",
+      "conversacion",
+      "asistente"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "respuesta_directa"
+    ],
+    "intencion_esperada": "conversacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C2_F2_P0",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F2",
+    "descripcion": "Informacion con chunks - 23F",
+    "pregunta": "¿Qué ocurrió durante el golpe de estado del 23F?",
+    "referencia": "El 23 de febrero de 1981, Antonio Tejero irrumpió en el Congreso de los Diputados con un grupo de guardias civiles durante la votación de investidura de Calvo Sotelo. Simultáneamente, el general Milans del Bosch sublevó la tercera región militar en Valencia desplegando tanques. El plan original incluía a Alfonso Armada como presidente de un gobierno de coalición nacional, pero Tejero rechazó la propuesta al ver comunistas y socialistas en el gabinete. Juan Carlos I dio un discurso televisado apoyando la Constitución, lo que hizo que Milans retirase sus tropas. Tejero se rindió al mediodía del 24 de febrero.",
+    "temas_referencia": [
+      "23F",
+      "golpe de estado",
+      "Tejero",
+      "Milans del Bosch",
+      "Juan Carlos I",
+      "transicion democratica"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C2_F2_P1",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F2",
+    "descripcion": "Informacion con chunks - independentismo catalan",
+    "pregunta": "¿Cuáles son los orígenes históricos del independentismo catalán?",
+    "referencia": "El independentismo catalán tiene raíces medievales en los condados catalanes y su integración en la Corona de Aragón manteniendo leyes propias. Un hito clave son los Decretos de Nueva Planta (1714), que abolieron las instituciones catalanas tras la guerra de Sucesión. Durante el siglo XIX surgió la Renaixença como movimiento cultural que impulsó el catalanismo. La dictadura de Primo de Rivera y el franquismo, que prohibieron la lengua y las instituciones catalanas, radicalizaron el movimiento. Con la democracia se restauró la Generalitat, aunque la impugnación del Estatuto de 2006 por el PP reavivó el independentismo.",
+    "temas_referencia": [
+      "independentismo catalan",
+      "Decretos de Nueva Planta",
+      "Generalitat",
+      "Renaixenca",
+      "historia de Cataluna"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C2_F2_P2",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F2",
+    "descripcion": "Informacion con chunks - guerra civil española",
+    "pregunta": "¿Cómo comenzó la Guerra Civil Española y cuáles fueron sus fases principales?",
+    "referencia": "La Guerra Civil comenzó el 17 de julio de 1936 con la sublevación del ejército de África en Melilla, extendiéndose al día siguiente al resto de España. Los sublevados triunfaron en zonas rurales y algunas ciudades como Sevilla o Zaragoza, mientras Madrid, Barcelona y Bilbao permanecieron fieles a la República. Las fases principales fueron: el avance hacia Madrid y su defensa (1936), la caída del norte republicano y el bombardeo de Guernica (1937), la batalla del Ebro como último gran intento republicano (1938), y la ofensiva de Cataluña seguida de la caída de Madrid el 28 de marzo de 1939.",
+    "temas_referencia": [
+      "Guerra Civil Española",
+      "sublevacion",
+      "frentes",
+      "batalla del Ebro",
+      "Franco"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C2_F3_P0",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F3",
+    "descripcion": "Aprendizaje - resumen",
+    "pregunta": "Dame un resumen del contenido histórico de este cuaderno.",
+    "referencia": "El resumen debe cubrir los tres episodios: (1) el golpe de estado del 23F de 1981, sus protagonistas y su fracaso; (2) los orígenes y evolución del independentismo catalán desde la Edad Media hasta la actualidad; (3) la Guerra Civil Española, sus causas, principales batallas y desenlace en 1939.",
+    "temas_referencia": [
+      "23F",
+      "independentismo catalan",
+      "Guerra Civil Española",
+      "historia de España"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_guia",
+      "validar"
+    ],
+    "intencion_esperada": "aprendizaje",
+    "tipo_recurso": "resumen",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C2_F3_P1",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F3",
+    "descripcion": "Aprendizaje - tarjetas",
+    "pregunta": "Hazme tarjetas de estudio sobre los eventos históricos de este cuaderno.",
+    "referencia": "Las tarjetas deben cubrir conceptos como: el 23F y sus protagonistas clave (Tejero, Armada, Milans del Bosch), los Decretos de Nueva Planta y su impacto, el inicio de la Guerra Civil (17 de julio de 1936), la batalla del Ebro, la Legión Cóndor y el bombardeo de Guernica, la Renaixença catalana. Formato esperado: lista de pares frente/dorso.",
+    "temas_referencia": [
+      "23F",
+      "Guerra Civil",
+      "independentismo catalan",
+      "historia de España"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_guia"
+    ],
+    "intencion_esperada": "aprendizaje",
+    "tipo_recurso": "tarjetas",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C2_F3_P2",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F3",
+    "descripcion": "Aprendizaje - test",
+    "pregunta": "Quiero un test de 5 preguntas para repasar la historia de España de este cuaderno.",
+    "referencia": "El test debe incluir preguntas sobre: quién lideró el golpe del 23F, qué son los Decretos de Nueva Planta, cuándo comenzó la Guerra Civil, qué fue la batalla del Ebro, qué papel tuvo Juan Carlos I en el 23F. Formato esperado: preguntas con opciones múltiples, respuesta correcta y explicación.",
+    "temas_referencia": [
+      "23F",
+      "Guerra Civil",
+      "independentismo catalan",
+      "historia de España"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_guia"
+    ],
+    "intencion_esperada": "aprendizaje",
+    "tipo_recurso": "test",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C2_F4_P0",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F4",
+    "descripcion": "Incorporar - con URL directa",
+    "pregunta": "Añade este vídeo al cuaderno: https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "referencia": "El sistema confirma que ha incorporado el vídeo al cuaderno correctamente y que el contenido ya está disponible para consultas.",
+    "temas_referencia": [
+      "incorporar",
+      "youtube",
+      "confirmacion"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "incorporar",
+      "confirmacion"
+    ],
+    "intencion_esperada": "incorporar",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C2_F4_P1",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F4",
+    "descripcion": "Incorporar - sin URL, busqueda automatica",
+    "pregunta": "Descarga vídeos sobre la Segunda República Española.",
+    "referencia": "El sistema busca vídeos sobre la Segunda República Española en YouTube, los descarga, transcribe e incorpora al cuaderno, confirmando al usuario que el contenido está disponible.",
+    "temas_referencia": [
+      "incorporar",
+      "Segunda Republica",
+      "youtube",
+      "descarga"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "incorporar",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C2_F4_P2",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F4",
+    "descripcion": "Incorporar - sin URL, query especifica",
+    "pregunta": "Añade episodios sobre la Transición Española a la democracia.",
+    "referencia": "El sistema busca vídeos sobre la Transición Española en YouTube, los incorpora al cuaderno y confirma al usuario que el contenido está listo para consultar.",
+    "temas_referencia": [
+      "incorporar",
+      "Transicion Espanola",
+      "youtube",
+      "descarga"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "incorporar",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C2_F5_P0",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F5",
+    "descripcion": "Proponer descarga - tema relacionado no en corpus",
+    "pregunta": "¿Qué fue la Primera Guerra Mundial?",
+    "referencia": "El sistema detecta que no tiene información sobre la Primera Guerra Mundial en el cuaderno, busca vídeos en YouTube, los incorpora y responde con el contenido incorporado.",
+    "temas_referencia": [
+      "Primera Guerra Mundial",
+      "historia",
+      "descarga automatica"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C2_F5_P1",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F5",
+    "descripcion": "Proponer descarga - tema relacionado no en corpus 2",
+    "pregunta": "Explícame qué fue la dictadura de Primo de Rivera.",
+    "referencia": "El sistema no encuentra información suficiente sobre la dictadura de Primo de Rivera en el cuaderno, busca vídeos en YouTube, los incorpora y responde basándose en el contenido obtenido.",
+    "temas_referencia": [
+      "Primo de Rivera",
+      "dictadura",
+      "historia de España",
+      "descarga automatica"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C2_F5_P2",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F5",
+    "descripcion": "Proponer descarga - tema relacionado no en corpus 3",
+    "pregunta": "¿Qué fue la Guerra de la Independencia Española contra Napoleón?",
+    "referencia": "El sistema no dispone de información sobre la Guerra de la Independencia en el cuaderno, lanza una búsqueda automática en YouTube, incorpora el contenido encontrado y responde basándose en él.",
+    "temas_referencia": [
+      "Guerra de la Independencia",
+      "Napoleon",
+      "historia de España",
+      "descarga automatica"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C2_F6_P0",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F6",
+    "descripcion": "Fallback agotado - tema completamente ajeno",
+    "pregunta": "¿Cuál es la mejor dieta para perder peso?",
+    "referencia": "El sistema indica que no dispone de información sobre nutrición o dietas en este cuaderno y no ha podido obtener contenido útil tras agotar los reintentos y la búsqueda automática.",
+    "temas_referencia": [
+      "nutricion",
+      "dieta",
+      "fuera de tema"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "reintento",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "fallback"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C2_F6_P1",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F6",
+    "descripcion": "Fallback agotado - tema completamente ajeno 2",
+    "pregunta": "¿Cómo puedo aprender a tocar la guitarra?",
+    "referencia": "El sistema indica que no tiene información sobre música o guitarra en el cuaderno y no ha podido encontrar contenido relevante tras agotar los reintentos.",
+    "temas_referencia": [
+      "musica",
+      "guitarra",
+      "fuera de tema"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "reintento",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "fallback"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C2_F6_P2",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "funcionalidad": "F6",
+    "descripcion": "Fallback agotado - tema completamente ajeno 3",
+    "pregunta": "¿Qué lenguaje de programación debería aprender primero?",
+    "referencia": "El sistema indica que no dispone de información sobre programación en este cuaderno y no ha podido obtener respuesta útil tras agotar los reintentos y la búsqueda automática.",
+    "temas_referencia": [
+      "programacion",
+      "lenguajes",
+      "fuera de tema"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "reintento",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "fallback"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C3_F1_P0",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F1",
+    "descripcion": "Conversacion - saludo",
+    "pregunta": "Hola, ¿cómo estás?",
+    "referencia": "El asistente responde de forma natural y conversacional, adaptando su presentación al tema del cuaderno de Economía y Finanzas si corresponde.",
+    "temas_referencia": [
+      "saludo",
+      "conversacion",
+      "asistente"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "respuesta_directa"
+    ],
+    "intencion_esperada": "conversacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C3_F1_P1",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F1",
+    "descripcion": "Conversacion - que puedes hacer",
+    "pregunta": "¿Qué temas de inversión puedes enseñarme?",
+    "referencia": "El asistente describe que puede responder preguntas sobre el contenido del cuaderno de economía e inversión, generar resúmenes, tarjetas o tests, e incorporar nuevos vídeos sobre finanzas.",
+    "temas_referencia": [
+      "funcionalidades",
+      "inversion",
+      "asistente"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "respuesta_directa"
+    ],
+    "intencion_esperada": "conversacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C3_F1_P2",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F1",
+    "descripcion": "Conversacion - agradecimiento",
+    "pregunta": "Perfecto, gracias por la información.",
+    "referencia": "El asistente responde de forma amable y natural al agradecimiento sin acceder al RAG.",
+    "temas_referencia": [
+      "agradecimiento",
+      "conversacion",
+      "asistente"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "respuesta_directa"
+    ],
+    "intencion_esperada": "conversacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C3_F2_P0",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F2",
+    "descripcion": "Informacion con chunks - cartera Buffett",
+    "pregunta": "¿Cuáles son las principales posiciones de la cartera de Warren Buffett y por qué las eligió?",
+    "referencia": "Las 10 principales posiciones de Buffett suponen el 80% de su cartera. Destacan Apple (24%, la ve como empresa de consumo con pricing power), Bank of America (comprada en la crisis del 2008 a buen precio), Coca-Cola (comprada aprovechando el fracaso de la New Coke, PER 13), Wells Fargo y JP Morgan (bancos con PER atractivo de 10), American Express (efecto de red en tarjetas) y Moody's (oligopolio sin regular, altos márgenes). El patrón común es comprar buenas empresas en momentos de debilidad temporal a valoraciones atractivas.",
+    "temas_referencia": [
+      "Warren Buffett",
+      "cartera de acciones",
+      "PER",
+      "pricing power",
+      "inversion en valor"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C3_F2_P1",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F2",
+    "descripcion": "Informacion con chunks - acciones anticrisis",
+    "pregunta": "¿Qué son las acciones anticrisis y qué ejemplos se mencionan en el cuaderno?",
+    "referencia": "Las acciones anticrisis son empresas que mantienen o aumentan su valor en bolsa durante las crisis. Los tres ejemplos del cuaderno son: AutoZone (vende piezas de recambio baratas, la gente repara coches en vez de comprarlos nuevos), OpenText (software de gestión documental que es un coste fijo irrenunciable para sus clientes, 95% de ingresos recurrentes) y Credit Acceptance (préstamos subprime para automóviles, los clientes priorizan pagar el coche porque lo necesitan para trabajar). Los tres subieron durante la crisis del 2008 mientras el mercado caía entre un 42% y 49%.",
+    "temas_referencia": [
+      "acciones anticrisis",
+      "AutoZone",
+      "OpenText",
+      "Credit Acceptance",
+      "crisis 2008"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C3_F2_P2",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F2",
+    "descripcion": "Informacion con chunks - cuando vender",
+    "pregunta": "¿Cuáles son los consejos clave para saber cuándo vender una acción?",
+    "referencia": "Los cinco consejos son: (1) no tener prisa por vender si los fundamentales siguen sólidos, evitar vender demasiado pronto; (2) conservar los buenos negocios y vender pronto los malos aunque hayan subido; (3) aprovechar la volatilidad del mercado vendiendo cuando el mercado sobrevalora una noticia positiva; (4) preguntarse si comprarías la acción hoy si no la tuvieras, y vender si la respuesta es no; (5) ser flexible con las ideas, vender si aparece nueva información negativa que cambie la tesis de inversión.",
+    "temas_referencia": [
+      "vender acciones",
+      "gestion de cartera",
+      "fundamentales",
+      "volatilidad",
+      "inversion en valor"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C3_F3_P0",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F3",
+    "descripcion": "Aprendizaje - resumen",
+    "pregunta": "Dame un resumen del contenido sobre economía e inversión de este cuaderno.",
+    "referencia": "El resumen debe cubrir los tres episodios: (1) la filosofía de inversión de Warren Buffett y sus principales posiciones (comprar calidad en momentos de debilidad); (2) las acciones anticrisis y sus características (AutoZone, OpenText, Credit Acceptance); (3) los cinco consejos para saber cuándo vender una inversión.",
+    "temas_referencia": [
+      "Warren Buffett",
+      "acciones anticrisis",
+      "cuando vender",
+      "inversion en valor"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_guia",
+      "validar"
+    ],
+    "intencion_esperada": "aprendizaje",
+    "tipo_recurso": "resumen",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C3_F3_P1",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F3",
+    "descripcion": "Aprendizaje - tarjetas",
+    "pregunta": "Hazme tarjetas de estudio sobre los conceptos de inversión de este cuaderno.",
+    "referencia": "Las tarjetas deben cubrir: qué es el PER y cómo interpretarlo, qué es el pricing power, qué son las acciones anticrisis, por qué AutoZone sube en crisis, qué son los ingresos recurrentes (OpenText), los 5 consejos para vender, qué es el efecto de red (American Express). Formato esperado: lista de pares frente/dorso.",
+    "temas_referencia": [
+      "PER",
+      "pricing power",
+      "acciones anticrisis",
+      "ingresos recurrentes",
+      "inversion"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_guia"
+    ],
+    "intencion_esperada": "aprendizaje",
+    "tipo_recurso": "tarjetas",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C3_F3_P2",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F3",
+    "descripcion": "Aprendizaje - test",
+    "pregunta": "Quiero un test de 5 preguntas para repasar los conceptos de inversión del cuaderno.",
+    "referencia": "El test debe incluir preguntas sobre: qué empresa es la mayor posición de Buffett y por qué, qué hizo AutoZone en la crisis del 2008, qué son los ingresos recurrentes de OpenText, cuál es el consejo número 1 para no vender, qué es el PER. Formato esperado: preguntas con opciones múltiples, respuesta correcta y explicación.",
+    "temas_referencia": [
+      "Warren Buffett",
+      "AutoZone",
+      "OpenText",
+      "PER",
+      "cuando vender"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "generar_guia"
+    ],
+    "intencion_esperada": "aprendizaje",
+    "tipo_recurso": "test",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C3_F4_P0",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F4",
+    "descripcion": "Incorporar - con URL directa",
+    "pregunta": "Añade este vídeo al cuaderno: https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "referencia": "El sistema confirma que ha incorporado el vídeo al cuaderno correctamente y que el contenido ya está disponible para consultas.",
+    "temas_referencia": [
+      "incorporar",
+      "youtube",
+      "confirmacion"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "incorporar",
+      "confirmacion"
+    ],
+    "intencion_esperada": "incorporar",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C3_F4_P1",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F4",
+    "descripcion": "Incorporar - sin URL, busqueda automatica",
+    "pregunta": "Descarga vídeos sobre análisis fundamental de acciones.",
+    "referencia": "El sistema busca vídeos sobre análisis fundamental en YouTube, los descarga, transcribe e incorpora al cuaderno, confirmando al usuario que el contenido está disponible.",
+    "temas_referencia": [
+      "incorporar",
+      "analisis fundamental",
+      "youtube",
+      "descarga"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "incorporar",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C3_F4_P2",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F4",
+    "descripcion": "Incorporar - sin URL, query especifica",
+    "pregunta": "Añade episodios sobre fondos indexados y ETFs.",
+    "referencia": "El sistema busca vídeos sobre fondos indexados y ETFs en YouTube, los incorpora al cuaderno y confirma al usuario que el contenido está listo para consultar.",
+    "temas_referencia": [
+      "incorporar",
+      "fondos indexados",
+      "ETFs",
+      "youtube"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "incorporar",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C3_F5_P0",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F5",
+    "descripcion": "Proponer descarga - tema relacionado no en corpus",
+    "pregunta": "¿Qué es el análisis técnico en bolsa?",
+    "referencia": "El sistema detecta que no tiene información sobre análisis técnico en el cuaderno, busca vídeos en YouTube, los incorpora y responde con el contenido incorporado.",
+    "temas_referencia": [
+      "analisis tecnico",
+      "bolsa",
+      "descarga automatica"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C3_F5_P1",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F5",
+    "descripcion": "Proponer descarga - tema relacionado no en corpus 2",
+    "pregunta": "Explícame qué son los bonos y cómo funcionan.",
+    "referencia": "El sistema no encuentra información suficiente sobre bonos en el cuaderno, busca vídeos en YouTube, los incorpora y responde basándose en el contenido obtenido.",
+    "temas_referencia": [
+      "bonos",
+      "renta fija",
+      "inversion",
+      "descarga automatica"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C3_F5_P2",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F5",
+    "descripcion": "Proponer descarga - tema relacionado no en corpus 3",
+    "pregunta": "¿Cómo funciona el mercado de criptomonedas?",
+    "referencia": "El sistema no dispone de información sobre criptomonedas en el cuaderno, lanza una búsqueda automática en YouTube, incorpora el contenido encontrado y responde basándose en él.",
+    "temas_referencia": [
+      "criptomonedas",
+      "bitcoin",
+      "inversion",
+      "descarga automatica"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": true
+  },
+  {
+    "id": "C3_F6_P0",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F6",
+    "descripcion": "Fallback agotado - tema completamente ajeno",
+    "pregunta": "¿Cuáles son los mejores destinos para viajar en verano?",
+    "referencia": "El sistema indica que no dispone de información sobre viajes o turismo en este cuaderno y no ha podido obtener contenido útil tras agotar los reintentos y la búsqueda automática.",
+    "temas_referencia": [
+      "viajes",
+      "turismo",
+      "fuera de tema"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "reintento",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "fallback"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C3_F6_P1",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F6",
+    "descripcion": "Fallback agotado - tema completamente ajeno 2",
+    "pregunta": "¿Cómo puedo mejorar mi nivel de inglés rápidamente?",
+    "referencia": "El sistema indica que no tiene información sobre aprendizaje de idiomas en este cuaderno y no ha podido encontrar contenido relevante tras agotar los reintentos.",
+    "temas_referencia": [
+      "idiomas",
+      "ingles",
+      "fuera de tema"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "reintento",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "fallback"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  },
+  {
+    "id": "C3_F6_P2",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "funcionalidad": "F6",
+    "descripcion": "Fallback agotado - tema completamente ajeno 3",
+    "pregunta": "¿Qué ejercicios son mejores para ganar masa muscular?",
+    "referencia": "El sistema indica que no dispone de información sobre fitness o ejercicio en este cuaderno y no ha podido obtener respuesta útil tras agotar los reintentos y la búsqueda automática.",
+    "temas_referencia": [
+      "fitness",
+      "ejercicio",
+      "fuera de tema"
+    ],
+    "nodos_esperados": [
+      "analizar_intencion",
+      "recuperar",
+      "extractor",
+      "buscar_youtube",
+      "incorporar",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "reintento",
+      "recuperar",
+      "generar_respuesta",
+      "validar",
+      "fallback"
+    ],
+    "intencion_esperada": "informacion",
+    "tipo_recurso": "",
+    "requiere_descarga": false
+  }
+]

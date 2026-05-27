@@ -1,0 +1,449 @@
+[
+  {
+    "id": "C1_MT_C1",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "ca6f8e37",
+    "tipo": "sin_descarga",
+    "descripcion": "Conversacion coherente que mezcla saludo, informacion sobre redes neuronales y aprendizaje con test",
+    "turns": [
+      {
+        "turn": 1,
+        "funcionalidad": "F1",
+        "descripcion": "Conversacion - saludo simple",
+        "pregunta": "Hola, que tal?",
+        "referencia": "El agente responde al saludo de forma natural y conversacional, adaptando su presentacion al tema del cuaderno de redes neuronales si corresponde.",
+        "temas_referencia": [
+          "saludo",
+          "conversacion",
+          "asistente"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "respuesta_directa"
+        ],
+        "intencion_esperada": "conversacion",
+        "tipo_recurso": "",
+        "requiere_descarga": false
+      },
+      {
+        "turn": 2,
+        "funcionalidad": "F2",
+        "descripcion": "Informacion - pregunta concreta sobre el funcionamiento de una neurona artificial",
+        "pregunta": "Como funciona una neurona artificial por dentro?",
+        "referencia": "Una neurona artificial realiza una suma ponderada de sus valores de entrada, donde cada conexion tiene un peso que indica con que intensidad afecta a la neurona. Ademas tiene un termino de sesgo o bias que permite mover verticalmente la funcion. Este calculo es equivalente a un modelo de regresion lineal.",
+        "temas_referencia": [
+          "neurona artificial",
+          "suma ponderada",
+          "pesos",
+          "sesgo",
+          "regresion lineal",
+          "redes neuronales"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "recuperar",
+          "generar_respuesta",
+          "validar"
+        ],
+        "intencion_esperada": "informacion",
+        "tipo_recurso": "",
+        "requiere_descarga": false
+      },
+      {
+        "turn": 3,
+        "funcionalidad": "F3",
+        "descripcion": "Aprendizaje - test sobre los conceptos de redes neuronales vistos en los episodios",
+        "pregunta": "Hazme un test sobre los conceptos basicos de redes neuronales",
+        "referencia": "El agente genera un test con preguntas sobre conceptos como neurona artificial, suma ponderada, pesos, sesgo, funciones de activacion (sigmoide, ReLU, tanh), capas ocultas, deep learning y backpropagation, con opciones de respuesta y explicacion de la correcta.",
+        "temas_referencia": [
+          "redes neuronales",
+          "neurona artificial",
+          "funciones de activacion",
+          "backpropagation",
+          "deep learning"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "recuperar",
+          "generar_guia",
+          "validar"
+        ],
+        "intencion_esperada": "aprendizaje",
+        "tipo_recurso": "test",
+        "requiere_descarga": false
+      }
+    ]
+  },
+  {
+    "id": "C1_MT_C2",
+    "cuaderno": "Redes Neuronales",
+    "notebook_id": "ca6f8e37",
+    "tipo": "con_descarga",
+    "descripcion": "Conversacion que comienza con una descarga por tema y continua con preguntas sobre el contenido descargado",
+    "turns": [
+      {
+        "turn": 1,
+        "funcionalidad": "F4",
+        "descripcion": "Incorporar - descarga por tema sin URL sobre redes convolucionales no presente en el corpus",
+        "pregunta": "Descarga este video https://www.youtube.com/watch?v=ZmLKqZYlYUI&list=PL-Ogd76BhmcB9OjPucsnc2-piEE96jJDQ&index=8",
+        "referencia": "El agente genera una query con la url dada, busca el video en YouTube, lo descarga, transcribe e indexa en el cuaderno y confirma al usuario que el contenido esta disponible.",
+        "temas_referencia": [
+          "redes convolucionales",
+          "CNN",
+          "deep learning",
+          "inteligencia artificial"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "extractor",
+          "buscar_youtube",
+          "incorporar",
+          "confirmacion"
+        ],
+        "intencion_esperada": "incorporar",
+        "tipo_recurso": "",
+        "requiere_descarga": true
+      },
+      {
+        "turn": 2,
+        "funcionalidad": "F2",
+        "descripcion": "Informacion - pregunta sobre el contenido recien descargado sobre redes convolucionales",
+        "pregunta": "Que es el overfitting?",
+        "referencia": "El overffiting en redes neuronales ocurre cuando el modelo aprende demasiado bien los datos de entrenamiento, incluyendo su ruido y peculiaridades, lo que hace que su rendimiento en datos nuevos o de prueba sea deficiente. Es como si el modelo se memorizara las respuestas en lugar de aprender patrones generales, lo que limita su capacidad de generalizacion.",
+        "temas_referencia": [
+          "redes convolucionales",
+          "CNN",
+          "reconocimiento de imagenes",
+          "deep learning"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "recuperar",
+          "generar_respuesta",
+          "validar"
+        ],
+        "intencion_esperada": "informacion",
+        "tipo_recurso": "",
+        "requiere_descarga": false
+      },
+      {
+        "turn": 3,
+        "funcionalidad": "F3",
+        "descripcion": "Aprendizaje - tarjetas sobre los conceptos clave de las redes convolucionales",
+        "pregunta": "Hazme unas tarjetas",
+        "referencia": "El agente genera tarjetas con los conceptos clave del video",
+        "temas_referencia": [
+          "redes convolucionales",
+          "CNN",
+          "convolucion",
+          "pooling",
+          "deep learning"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "recuperar",
+          "generar_guia",
+          "validar"
+        ],
+        "intencion_esperada": "aprendizaje",
+        "tipo_recurso": "tarjetas",
+        "requiere_descarga": false
+      }
+    ]
+  },
+  {
+    "id": "C2_MT_C1",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "tipo": "sin_descarga",
+    "descripcion": "Conversacion coherente que mezcla saludo, informacion sobre el 23F y aprendizaje con tarjetas",
+    "turns": [
+      {
+        "turn": 1,
+        "funcionalidad": "F1",
+        "descripcion": "Conversacion - saludo simple",
+        "pregunta": "Hola, que tal?",
+        "referencia": "El agente responde al saludo de forma natural y conversacional, adaptando su presentacion al tema del cuaderno de historia si corresponde.",
+        "temas_referencia": [
+          "saludo",
+          "conversacion",
+          "asistente"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "respuesta_directa"
+        ],
+        "intencion_esperada": "conversacion",
+        "tipo_recurso": "",
+        "requiere_descarga": false
+      },
+      {
+        "turn": 2,
+        "funcionalidad": "F2",
+        "descripcion": "Informacion - pregunta concreta sobre el 23F presente en el corpus",
+        "pregunta": "Que paso exactamente el 23 de febrero de 1981 en el Congreso de los Diputados?",
+        "referencia": "El teniente coronel Antonio Tejero entro en el Congreso con un grupo de guardias civiles durante la votacion de investidura de Calvo Sotelo. Abrio fuego, haciendo que los diputados se refugiasen tras sus escanos. Solo Gutierrez Mellado, Adolfo Suarez y Santiago Carrillo permanecieron impasibles ante las balas.",
+        "temas_referencia": [
+          "23F",
+          "golpe de estado",
+          "Tejero",
+          "Congreso",
+          "historia de España"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "recuperar",
+          "generar_respuesta",
+          "validar"
+        ],
+        "intencion_esperada": "informacion",
+        "tipo_recurso": "",
+        "requiere_descarga": false
+      },
+      {
+        "turn": 3,
+        "funcionalidad": "F3",
+        "descripcion": "Aprendizaje - tarjetas sobre los personajes del 23F",
+        "pregunta": "Hazme unas tarjetas sobre los personajes principales del 23F",
+        "referencia": "El agente genera tarjetas con al menos estos personajes: Antonio Tejero (lider del asalto al Congreso), Alfonso Armada (hombre de confianza del rey con plan de gobierno de coalicion), Jaime Milans del Bosch (capitan general que sublevó Valencia), Adolfo Suarez (presidente secuestrado) y Juan Carlos I (rey que freno el golpe con su discurso televisado).",
+        "temas_referencia": [
+          "23F",
+          "golpe de estado",
+          "Tejero",
+          "Armada",
+          "Milans del Bosch",
+          "historia de España"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "recuperar",
+          "generar_guia",
+          "validar"
+        ],
+        "intencion_esperada": "aprendizaje",
+        "tipo_recurso": "tarjetas",
+        "requiere_descarga": false
+      }
+    ]
+  },
+  {
+    "id": "C2_MT_C2",
+    "cuaderno": "Historia",
+    "notebook_id": "6ba29e69",
+    "tipo": "con_descarga",
+    "descripcion": "Conversacion que comienza con una descarga por tema y continua con preguntas sobre el contenido descargado",
+    "turns": [
+      {
+        "turn": 1,
+        "funcionalidad": "F4",
+        "descripcion": "Incorporar - descarga por tema sin URL",
+        "pregunta": "Descarga videos sobre la Segunda Republica española",
+        "referencia": "El agente genera una query sobre la Segunda Republica española, busca episodios relevantes en YouTube, los descarga, transcribe e indexa en el cuaderno y confirma al usuario que el contenido esta disponible.",
+        "temas_referencia": [
+          "Segunda Republica",
+          "historia de España"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "extractor",
+          "buscar_youtube",
+          "incorporar",
+          "confirmacion"
+        ],
+        "intencion_esperada": "incorporar",
+        "tipo_recurso": "",
+        "requiere_descarga": true
+      },
+      {
+        "turn": 2,
+        "funcionalidad": "F2",
+        "descripcion": "Informacion - pregunta sobre el contenido recien descargado",
+        "pregunta": "Que fue la Segunda Republica española y cuando se proclamo?",
+        "referencia": "El agente recupera chunks del contenido recien descargado y genera una respuesta sobre la Segunda Republica española, su proclamacion y sus caracteristicas principales.",
+        "temas_referencia": [
+          "Segunda Republica",
+          "historia de España",
+          "proclamacion"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "recuperar",
+          "generar_respuesta",
+          "validar"
+        ],
+        "intencion_esperada": "informacion",
+        "tipo_recurso": "",
+        "requiere_descarga": false
+      },
+      {
+        "turn": 3,
+        "funcionalidad": "F3",
+        "descripcion": "Aprendizaje - resumen sobre las causas del fin de la Segunda Republica",
+        "pregunta": "Dame un resumen de las causas que llevaron al fin de la Segunda Republica",
+        "referencia": "El agente genera un resumen estructurado sobre las causas del fin de la Segunda Republica, incluyendo el alzamiento militar del 17 de julio de 1936 y el inicio de la Guerra Civil.",
+        "temas_referencia": [
+          "Segunda Republica",
+          "Guerra Civil",
+          "historia de España"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "recuperar",
+          "generar_guia",
+          "validar"
+        ],
+        "intencion_esperada": "aprendizaje",
+        "tipo_recurso": "resumen",
+        "requiere_descarga": false
+      }
+    ]
+  },
+  {
+    "id": "C3_MT_C1",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "tipo": "sin_descarga",
+    "descripcion": "Conversacion coherente que mezcla saludo, informacion sobre la cartera de Buffett y aprendizaje con tarjetas",
+    "turns": [
+      {
+        "turn": 1,
+        "funcionalidad": "F1",
+        "descripcion": "Conversacion - saludo simple",
+        "pregunta": "Hola, que tal?",
+        "referencia": "El agente responde al saludo de forma natural y conversacional, adaptando su presentacion al tema del cuaderno de economia e inversiones si corresponde.",
+        "temas_referencia": [
+          "saludo",
+          "conversacion",
+          "asistente"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "respuesta_directa"
+        ],
+        "intencion_esperada": "conversacion",
+        "tipo_recurso": "",
+        "requiere_descarga": false
+      },
+      {
+        "turn": 2,
+        "funcionalidad": "F2",
+        "descripcion": "Informacion - pregunta concreta sobre la cartera de Warren Buffett",
+        "pregunta": "Cuales son las principales posiciones de la cartera de Warren Buffett y por que las eligio?",
+        "referencia": "Las principales posiciones de la cartera de Buffett son Apple con un 24%, Bank of America, Coca-Cola con un 10%, Wells Fargo con un 10% y American Express con un 9%. Buffett las eligio porque son empresas de calidad con ventajas competitivas como el pricing power, que las compro en momentos de debilidad temporal y a valoraciones atractivas medidas por el PER.",
+        "temas_referencia": [
+          "Warren Buffett",
+          "cartera de inversiones",
+          "Apple",
+          "Coca-Cola",
+          "PER",
+          "inversion en valor"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "recuperar",
+          "generar_respuesta",
+          "validar"
+        ],
+        "intencion_esperada": "informacion",
+        "tipo_recurso": "",
+        "requiere_descarga": false
+      },
+      {
+        "turn": 3,
+        "funcionalidad": "F3",
+        "descripcion": "Aprendizaje - tarjetas sobre los conceptos de inversion de Warren Buffett",
+        "pregunta": "Hazme unas tarjetas sobre los conceptos clave de inversion que usa Warren Buffett",
+        "referencia": "El agente genera tarjetas con al menos estos conceptos: pricing power (capacidad de subir precios sin perder clientes), PER (multiplicador precio-beneficios), circulo de competencia (invertir en lo que conoces), ventaja competitiva y comprar en momentos de debilidad temporal.",
+        "temas_referencia": [
+          "Warren Buffett",
+          "inversion en valor",
+          "pricing power",
+          "PER",
+          "ventaja competitiva"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "recuperar",
+          "generar_guia",
+          "validar"
+        ],
+        "intencion_esperada": "aprendizaje",
+        "tipo_recurso": "tarjetas",
+        "requiere_descarga": false
+      }
+    ]
+  },
+  {
+    "id": "C3_MT_C2",
+    "cuaderno": "Economia y Finanzas",
+    "notebook_id": "32471f62",
+    "tipo": "con_descarga",
+    "descripcion": "Conversacion que comienza con una descarga por tema y continua con preguntas sobre el contenido descargado",
+    "turns": [
+      {
+        "turn": 1,
+        "funcionalidad": "F4",
+        "descripcion": "Incorporar - descarga por tema sin URL sobre un tema no presente en el corpus",
+        "pregunta": "Descarga videos sobre como analizar balances empresariales",
+        "referencia": "El agente genera una query sobre analisis de balances empresariales, busca episodios relevantes en YouTube, los descarga, transcribe e indexa en el cuaderno y confirma al usuario que el contenido esta disponible.",
+        "temas_referencia": [
+          "balances empresariales",
+          "analisis financiero",
+          "economia"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "extractor",
+          "buscar_youtube",
+          "incorporar",
+          "confirmacion"
+        ],
+        "intencion_esperada": "incorporar",
+        "tipo_recurso": "",
+        "requiere_descarga": true
+      },
+      {
+        "turn": 2,
+        "funcionalidad": "F2",
+        "descripcion": "Informacion - pregunta sobre el contenido recien descargado",
+        "pregunta": "Como se analiza el balance de una empresa para saber si es una buena inversion?",
+        "referencia": "El agente recupera chunks del contenido recien descargado y genera una respuesta sobre los principales elementos a analizar en el balance de una empresa para evaluar su solidez financiera.",
+        "temas_referencia": [
+          "balance empresarial",
+          "analisis financiero",
+          "inversion"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "recuperar",
+          "generar_respuesta",
+          "validar"
+        ],
+        "intencion_esperada": "informacion",
+        "tipo_recurso": "",
+        "requiere_descarga": false
+      },
+      {
+        "turn": 3,
+        "funcionalidad": "F3",
+        "descripcion": "Aprendizaje - resumen sobre los puntos clave del analisis de balances",
+        "pregunta": "Dame un resumen de los puntos clave para analizar el balance de una empresa",
+        "referencia": "El agente genera un resumen estructurado sobre los puntos clave del analisis de balances empresariales basandose en el contenido recien descargado.",
+        "temas_referencia": [
+          "balance empresarial",
+          "analisis financiero",
+          "inversion"
+        ],
+        "nodos_esperados": [
+          "analizar_intencion",
+          "recuperar",
+          "generar_guia",
+          "validar"
+        ],
+        "intencion_esperada": "aprendizaje",
+        "tipo_recurso": "resumen",
+        "requiere_descarga": false
+      }
+    ]
+  }
+]
